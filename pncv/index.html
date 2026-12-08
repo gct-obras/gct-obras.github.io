@@ -160,7 +160,7 @@ function desenharLista(){
   const pend = pendentes();
   let itens = S.dados.pontos.map(p=>({p, r:resumoPonto(p)})).filter(({p,r})=>{
     if(termos.length){
-      const alvo = norm(`br-${p.br} br ${p.br} km ${p.km} ${p.km.replace(',','.')} ${p.mun} ${p.cod} ${p.et} ${p.tipo}`);
+      const alvo = norm(`br-${p.br} br ${p.br} km ${p.km} ${p.km.replace(',','.')} ${p.mun} ${p.cod} ${p.et} ${p.tipo} ${p.reg||''}`);
       if(!termos.every(t=>alvo.includes(t))) return false;
       return true;  // na pesquisa mostra o ponto mesmo se estiver completo
     }
@@ -175,7 +175,7 @@ function desenharLista(){
   el.innerHTML = itens.slice(0,300).map(({p,r})=>{
     const np = pend.filter(x=>x.ponto===p.id).length;
     return `<div class="ponto" data-id="${esc(p.id)}"><div class="t">BR-${esc(p.br)} km ${esc(p.km)} · ${esc(p.mun)}</div>
-    <div class="s">${esc(p.cod||'sem código')} · ${esc(p.et||'')} · ${esc(p.tipo)} · faixa${p.faixas.length>1?'s':''} ${p.faixas.map(f=>esc(f.f)).join(', ')}${p.sit?' · '+esc(p.sit):''}</div>
+    <div class="s">${esc(p.cod||'sem código')} · ${esc(p.et||'')} · ${esc(p.tipo)} · faixa${p.faixas.length>1?'s':''} ${p.faixas.map(f=>esc(f.f)).join(', ')}${p.sit?' · '+esc(p.sit):''}${p.reg?' · Regional '+esc(p.reg):''}</div>
     <div class="chips">${r.venc?`<span class="chip c-venc">${r.venc} vencida${r.venc>1?'s':''}</span>`:''}${r.sem?`<span class="chip c-sem">${r.sem} sem previsão</span>`:''}${r.prev?`<span class="chip c-prev">${r.prev} prevista${r.prev>1?'s':''}</span>`:''}<span class="chip c-ok">${r.feitas}/${r.total} concluídas</span></div>
     ${np?`<div class="pend">${np} lançamento${np>1?'s':''} enviado${np>1?'s':''} — entra na planilha na próxima atualização</div>`:''}
     <div class="barra"><i style="width:${Math.round(100*r.feitas/r.total)}%"></i></div></div>`;
@@ -204,7 +204,7 @@ function telaPonto(id){
   app.innerHTML = `<div class="topo"><h1>${esc(S.dados.titulo)} <button class="sair" id="sair">Contratos</button></h1><small>${S.multi?'Marque as etapas que vão receber a mesma informação':'Toque na etapa para lançar'}</small></div>
   <div class="det-cab"><button class="voltar" id="volta">‹ Voltar à lista</button>
   <div class="t" style="font-weight:650">BR-${esc(p.br)} km ${esc(p.km)} · ${esc(p.mun)}</div>
-  <div class="s" style="color:var(--sub);font-size:13px">${esc(p.cod||'sem código')} · ${esc(p.et)} · ${esc(p.tipo)} · faixas ${p.faixas.map(f=>esc(f.f)).join(', ')}</div>
+  <div class="s" style="color:var(--sub);font-size:13px">${esc(p.cod||'sem código')} · ${esc(p.et)} · ${esc(p.tipo)} · faixas ${p.faixas.map(f=>esc(f.f)).join(', ')}${p.reg?' · Regional '+esc(p.reg):''}</div>
   <div class="modo"><button id="m1" class="${S.multi?'':'on'}">Uma etapa</button><button id="m2" class="${S.multi?'on':''}">Várias etapas de uma vez</button></div></div>
   <main style="${S.multi?'padding-bottom:90px':''}">${p.ni?'':'<div class="aviso">Este ponto ainda não tem NI. Lance apenas previsões.</div>'}${html}</main>
   ${S.multi?`<div class="multi-bar"><button class="btn" id="mlanc" ${S.sel.size?'':'disabled'}>Lançar ${S.sel.size} etapa${S.sel.size===1?'':'s'}</button></div>`:''}`;
