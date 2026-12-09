@@ -66,6 +66,8 @@ label{display:block;font-size:14px;color:var(--sub);margin:10px 0 4px}
 .pend{font-size:12px;color:var(--prev);margin-top:3px}
 .info{display:grid;grid-template-columns:auto 1fr;gap:2px 10px;font-size:13px;margin-top:8px}
 .info dt{color:var(--sub)}.info dd{margin:0}
+.mapa{display:inline-flex;align-items:center;gap:6px;margin-top:10px;padding:9px 14px;border-radius:10px;background:var(--azul2);color:#fff;font-weight:650;font-size:14px;text-decoration:none}
+.coord{font-variant-numeric:tabular-nums}
 .modo{display:flex;gap:8px;margin:10px 0 2px}
 .modo button{flex:1;padding:9px;border-radius:10px;border:1px solid var(--azul2);background:#fff;color:var(--azul2);font-weight:600;font-size:14px}
 .modo button.on{background:var(--azul2);color:#fff}
@@ -117,9 +119,12 @@ function estudoSit(p){ const e=norm(p.estudo);
 const ORDEM_ESTUDO = {ok:0, ress:1, pend:2, rep:3, canc:4};
 const AVISO_ESTUDO = {canc:'ESTUDO CANCELADO — não executar a obra neste ponto', rep:'ESTUDO REPROVADO — não executar a obra neste ponto até a aprovação', pend:'ESTUDO PENDENTE DE APROVAÇÃO — não executar a obra neste ponto até a aprovação'};
 
+/* coordenadas do estudo técnico (página 1), por nº do item — arquivo coordenadas.json ao lado da página */
+let COORD = {};
 async function abrir(reg){
   const r = await fetch(`dados/${reg}.json?t=${Date.now()}`, {cache:'no-store'});
   if(!r.ok) throw new Error('Dados da regional não encontrados.');
+  try{ const c = await fetch(`coordenadas.json?t=${Date.now()}`, {cache:'no-store'}); if(c.ok) COORD = (await c.json()).pontos || {}; }catch(e){ COORD = {}; }
   return r.json();
 }
 
@@ -232,8 +237,10 @@ function telaPonto(id){
   <div class="t">${esc(p.end)}</div>
   <dl class="info"><dt>Item</dt><dd>${esc(p.id)} · OS ${esc(p.os)}</dd><dt>Município</dt><dd>${esc(p.mun)}</dd>
   <dt>Equipamento</dt><dd>${esc(p.tipo)} · ${esc(p.fab)} · ${esc(p.fx)} faixa(s) · ${esc(p.vel)} km/h</dd>
+  ${COORD[p.id]?`<dt>Coordenada</dt><dd class="coord">${COORD[p.id].lat.toFixed(6)}, ${COORD[p.id].lon.toFixed(6)}</dd>`:''}
   <dt>Estudo técnico</dt><dd class="${es==='ok'?'':'estudo-'+es}">${esc(p.estudo)}</dd><dt>Ponto</dt><dd>${esc(p.novo)}${p.prio?' · prioritário':''}</dd>
   ${(p.prazo||p.prazo_txt)?`<dt class="prazo">Prazo final</dt><dd class="prazo">${p.prazo?br(p.prazo):esc(p.prazo_txt)}${p.sit?' · '+esc(p.sit):''}</dd>`:''}</dl>
+  ${COORD[p.id]?`<a class="mapa" href="https://www.google.com/maps/search/?api=1&query=${COORD[p.id].lat},${COORD[p.id].lon}" target="_blank" rel="noopener">📍 Abrir no mapa</a>`:''}
   ${es==='ress'?'<div class="alerta-estudo e-ress">APROVADO COM RESSALVAS</div>':''}${AVISO_ESTUDO[es]?`<div class="alerta-estudo e-${es}">${AVISO_ESTUDO[es]}</div>`:''}
   ${livres.length>1?`<div class="modo"><button id="m1" class="${S.multi?'':'on'}">Uma etapa</button><button id="m2" class="${S.multi?'on':''}">Várias etapas de uma vez</button></div>`:''}</div>
   <main style="${S.multi?'padding-bottom:90px':''}">${tv?`<div class="aviso">Ponto com situação <b>${esc(tv)}</b> na planilha.</div>`:''}${html}</main>
