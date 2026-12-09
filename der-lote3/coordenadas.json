@@ -1,6 +1,66 @@
 {
- "fonte": "Estudos técnicos (página 1) – pasta Downloads\\Estudos lote 03 – lido em 09/12/2026",
+ "fonte": "Estudos técnicos (página 1) – Downloads\\Estudos lote 03 3ªos e 2ªos – lido em 09/12/2026",
  "pontos": {
+  "38": {
+   "lat": -18.61025,
+   "lon": -48.74475,
+   "estudo": "Rev01 MGC452 Km 54,85 - Tupaciguara.pdf"
+  },
+  "39": {
+   "lat": -18.611753,
+   "lon": -48.735314,
+   "estudo": "Rev01 MGC452 Km 55,90 - Tupaciguara.pdf"
+  },
+  "40": {
+   "lat": -18.606139,
+   "lon": -48.696267,
+   "estudo": "Rev01 MGC452 km 57,55 - Tupaciguara.pdf"
+  },
+  "41": {
+   "lat": -18.604769,
+   "lon": -48.710503,
+   "estudo": "Rev01 MGC452 Km 56,05 - Tupaciguara.pdf"
+  },
+  "68": {
+   "lat": -20.92645,
+   "lon": -46.980178,
+   "estudo": "Rev01 MGC491 Km 4,00 - São Sebastião do Paraíso.pdf"
+  },
+  "92": {
+   "lat": -18.303432,
+   "lon": -47.122921,
+   "estudo": "Rev01 MG188 Km 319,80 - Coromandel.pdf"
+  },
+  "97": {
+   "lat": -18.759354,
+   "lon": -47.689287,
+   "estudo": "MG223 Km 38,7 - Estrela do Sul.pdf"
+  },
+  "98": {
+   "lat": -18.75965,
+   "lon": -47.692203,
+   "estudo": "MG223 Km 39,00 - Estrela do Sul.pdf"
+  },
+  "99": {
+   "lat": -18.68774,
+   "lon": -47.803993,
+   "estudo": "Rev01 MG223 Km 57,60 - Estrela do Sul.pdf"
+  },
+  "112": {
+   "lat": -20.022532,
+   "lon": -49.02584,
+   "estudo": "MG255 Km 8,50 - Frutal.pdf"
+  },
+  "124": {
+   "lat": -18.071223,
+   "lon": -46.861078,
+   "estudo": "Rev01 MGC354 Km 81,00 - Lagamar.pdf"
+  },
+  "129": {
+   "lat": -18.373206,
+   "lon": -46.4501,
+   "estudo": "Rev01 MGC354 Km 145,75 - Presidente Olegário.pdf"
+  },
   "147": {
    "lat": -20.648047,
    "lon": -46.320481,
