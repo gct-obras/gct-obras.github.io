@@ -1,6 +1,181 @@
 {
- "fonte": "Estudos técnicos (página 1) – Downloads\\Estudos lote 03 3ªos e 2ªos – lido em 09/12/2026",
+ "fonte": "Página 1 dos estudos técnicos (1ª, 2ª e 3ª OS) — pastas Estudos lote 03 1ªos/2ªos/3ªos",
  "pontos": {
+  "1": {
+   "lat": -20.835485,
+   "lon": -46.364262,
+   "estudo": "Rev04 Rev03 MG446 km 14,00 - Alpinopolis.pdf"
+  },
+  "2": {
+   "lat": -19.56546,
+   "lon": -50.01642,
+   "estudo": "Rev06 MGC497 km 210,05 - Campina Verde.pdf"
+  },
+  "3": {
+   "lat": -20.425094,
+   "lon": -46.860133,
+   "estudo": "Rev03 LMG856 km 21,50 - Cassia.pdf"
+  },
+  "4": {
+   "lat": -20.601408,
+   "lon": -46.920075,
+   "estudo": "Rev02 MG444 km 0,80 - Cassia.pdf"
+  },
+  "5": {
+   "lat": -18.184993,
+   "lon": -47.085932,
+   "estudo": "Rev03 MG188 Km 300,40 - Coromandel.pdf"
+  },
+  "6": {
+   "lat": -21.368106,
+   "lon": -46.947701,
+   "estudo": "Rev03 MG449 km 6,50 - Acerburgo.pdf"
+  },
+  "7": {
+   "lat": -19.464658,
+   "lon": -46.512044,
+   "estudo": "Rev04 MG235 km 138,90 - Ibia.pdf"
+  },
+  "8": {
+   "lat": -21.16076,
+   "lon": -46.1041,
+   "estudo": "Rev02 MG184 km 32,70 - Alterosa.pdf"
+  },
+  "9": {
+   "lat": -16.988146,
+   "lon": -46.256056,
+   "estudo": "Rev01 LMG680 km 27,50 - Paracatu.pdf"
+  },
+  "10": {
+   "lat": -18.92689,
+   "lon": -48.34146,
+   "estudo": "Rev05 MGC497 km 2,80 - Uberlândia.pdf"
+  },
+  "11": {
+   "lat": -20.849072,
+   "lon": -46.379281,
+   "estudo": "Rev 01 MG446 km 16,40 - Alpinópolis.pdf"
+  },
+  "12": {
+   "lat": -20.875883,
+   "lon": -46.361217,
+   "estudo": "Rev02 MGC265 km 542,00 - Alpinópolis.pdf"
+  },
+  "13": {
+   "lat": -20.626771,
+   "lon": -47.0816,
+   "estudo": "Rev04 MG444 km 19,90 - Capetinga.pdf"
+  },
+  "14": {
+   "lat": -19.962875,
+   "lon": -47.786625,
+   "estudo": "Rev01.1 AMG2560 km 7,85 - Delta.pdf"
+  },
+  "16": {
+   "lat": -19.096547,
+   "lon": -46.666162,
+   "estudo": "Rev03 MG230 km 67,00 - Serra do Salitre.pdf"
+  },
+  "17": {
+   "lat": -19.739075,
+   "lon": -47.883314,
+   "estudo": "Rev01.1 AMG2555 km 4,20 - Uberaba.pdf"
+  },
+  "18": {
+   "lat": -18.494153,
+   "lon": -47.408919,
+   "estudo": "Rev03 MG190 km 0,55 - Abadia dos Dourados.pdf"
+  },
+  "19": {
+   "lat": -19.770289,
+   "lon": -46.849188,
+   "estudo": "Rev04 MGC146 km 186,75 - Araxá.pdf"
+  },
+  "20": {
+   "lat": -19.576421,
+   "lon": -49.945668,
+   "estudo": "Rev01 MGC497 Km 202,10 - Campina Verde.pdf"
+  },
+  "21": {
+   "lat": -19.001109,
+   "lon": -49.491495,
+   "estudo": "Rev02 MGC154 km 68,30 - Ituiutaba.pdf"
+  },
+  "22": {
+   "lat": -18.815614,
+   "lon": -47.537398,
+   "estudo": "Rev01.1 MG190 Km 42,00 - Monte Carmelo.pdf"
+  },
+  "23": {
+   "lat": -17.924139,
+   "lon": -46.363861,
+   "estudo": "Rev01 MG410 Km 30,20 - Presidente Olegário.pdf"
+  },
+  "24": {
+   "lat": -18.347987,
+   "lon": -46.491567,
+   "estudo": "Rev02 MGC354 Km 139,95 - Presidente Olegario.pdf"
+  },
+  "25": {
+   "lat": -19.836865,
+   "lon": -46.866479,
+   "estudo": "Rev02 MGC146 km 197,90 - Tapira.pdf"
+  },
+  "26": {
+   "lat": -18.934758,
+   "lon": -48.346042,
+   "estudo": "Rev04 MGC497 Km 3,80 - Uberlândia.pdf"
+  },
+  "27": {
+   "lat": -16.15646,
+   "lon": -46.954453,
+   "estudo": "Rev02 MG307 km 35,05 - Unaí.pdf"
+  },
+  "28": {
+   "lat": -16.162971,
+   "lon": -46.954271,
+   "estudo": "Rev02.1 MG188 km 36,90 - Unaí.pdf"
+  },
+  "29": {
+   "lat": -20.021941,
+   "lon": -48.237048,
+   "estudo": "Rev02 AMG2540 Km 1,50 - Conceição das Alagoas.pdf"
+  },
+  "30": {
+   "lat": -18.63688,
+   "lon": -47.062223,
+   "estudo": "Rev02 MG188 Km 368,40 - Coromandel.pdf"
+  },
+  "31": {
+   "lat": -17.447924,
+   "lon": -46.97911,
+   "estudo": "Rev01 MG188 KM 197,70 - Paracatu.pdf"
+  },
+  "32": {
+   "lat": -20.386699,
+   "lon": -46.854886,
+   "estudo": "Rev02 LMG856 km 27,00 - Delfinopolis.pdf"
+  },
+  "33": {
+   "lat": -20.628719,
+   "lon": -46.862474,
+   "estudo": "Rev02 MG344 km 71,00 - Cássia.pdf"
+  },
+  "34": {
+   "lat": -21.403267,
+   "lon": -46.980585,
+   "estudo": "Rev 01 MG449 km 12,00 - Arceburgo.pdf"
+  },
+  "35": {
+   "lat": -19.99502,
+   "lon": -47.404484,
+   "estudo": "Rev01.1 MG428 km 97,45 - Sacramento.pdf"
+  },
+  "36": {
+   "lat": -19.837074,
+   "lon": -46.863044,
+   "estudo": "Rev04 MGC146 km 197,35 - Tapira.pdf"
+  },
   "38": {
    "lat": -18.61025,
    "lon": -48.74475,
